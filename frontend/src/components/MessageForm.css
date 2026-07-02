@@ -1,0 +1,82 @@
+/* Container styling */
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease-in-out;
+  
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  color: #0066cc;
+  margin-bottom: 20px;
+  font-family: "Segoe UI", sans-serif;
+  animation: slideDown 1s ease;
+}
+
+/* Inputs */
+.form-input,
+.form-textarea {
+  width: 95%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid black;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 8px rgba(0, 102, 204, 0.4);
+  transform: scale(1.02);
+}
+
+/* Textarea */
+.form-textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+/* Button */
+.form-button {
+  width: 30%;
+  padding: 12px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+   justify-items: center;
+   align-items: center;
+}
+
+.form-button:hover {
+  background: #004c99;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 102, 204, 0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.margin{
+    margin-top: 200px;
+    
+}

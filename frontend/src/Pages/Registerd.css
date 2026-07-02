@@ -1,0 +1,88 @@
+.hero3 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 2rem;
+  background: url("https://media.istockphoto.com/id/1452316636/photo/paramedics-taking-patient-on-stretcher-from-ambulance-to-hospital.webp?a=1&b=1&s=612x612&w=0&k=20&c=-ow6XMHnCLt2zs88LI0vZ7wNvPAM1rAnNdDvbtbE-QE=") 
+              no-repeat center center/cover;
+  color: #fff;
+}
+
+/* Dark overlay for readability */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.hero3-content {
+  max-width: 500px;
+  z-index: 2;
+}
+
+.hero3-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero3-title span {
+  color: #ffd700;
+}
+
+.hero3-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero3-form {
+  background: #fff;
+  color: #333;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 500px;
+  z-index: 2;
+}
+
+.hero3-form h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-field:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102,126,234,0.5);
+  outline: none;
+}
+
+.btnnn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #667eea;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btnnn:hover {
+  background: #5a67d8;
+}

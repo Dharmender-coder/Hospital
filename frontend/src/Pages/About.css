@@ -1,0 +1,195 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.sections-page {
+  overflow-x: hidden;
+}
+
+/* Hero Banner */
+.hero-banner {
+  height: 100vh;
+  background: url("https://plus.unsplash.com/premium_photo-1661440309484-34dfa456ff9c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODV8fGRvY3RvcnMlMjBhbmQlMjBudXJzZXMlMjBpbiUyMHN0YW5kaW5nJTIwcG9zZXxlbnwwfHwwfHx8MA%3D%3D") center/cover fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 10px;
+  animation: fadeInUp 2s ease forwards;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.hero-btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background: #00aaff;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.hero-btn:hover {
+  transform: scale(1.1);
+  background: #0077cc;
+}
+
+/* Cards Section */
+.cardss {
+  padding: 4rem 2rem;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+ 
+}
+
+.cards {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  border-radius: 10px;
+  width: 28%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+   color: white;
+}
+
+.cards img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.cards:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Testimonials Section */
+.testimonialsss {
+  padding: 4rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+
+.testimonialss-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+}
+
+.testimonialss-card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 30%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+   color: white;
+}
+
+.testimonialss-card img {
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.testimonialss-card:hover {
+  transform: scale(1.1, 1.0);
+}
+
+/* Call to Action */
+.cta {
+  background: linear-gradient(to right, #00aaff, #00ffaa);
+  padding: 4rem 2rem;
+  text-align: center;
+  color: white;
+}
+
+.cta-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #00aaff;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.cta-btn:hover {
+  transform: scale(1.1);
+  background: #00aaff;
+  color: white;
+}
+
+/* Motion Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cardp {
+  position: relative;
+  border-radius: 8px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 15px;
+  padding-left: 10px;
+  padding-right: 20px;
+  min-height: 460px;
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  background-image: url('https://media.istockphoto.com/id/1318028140/photo/emergency-room-sign.webp?a=1&b=1&s=612x612&w=0&k=20&c=HOXwun73Zg8vJURyd_VV97rwSWpP-xA_5PExTISs9jE=');
+ 
+}
+.cardp {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.cardp:hover {
+  /* transform: translateY(-10px); */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.cardp img {
+    
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  
+ 
+}
+
+
